@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epic Imbalance Workshop</title>
+<meta name="description" content="Epic Imbalance: 2 day intensive clown workshop with Gozde Atalay. Lisbon, 19 and 20 June 2027.">
+<link rel="canonical" href="https://lisbonplayground.com/epic-imbalance/">
+<meta name="theme-color" content="#0B4A38">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lisbonplayground.com/epic-imbalance/">
+<meta property="og:site_name" content="Lisbon Playground">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Epic Imbalance: 2 day intensive clown workshop with Gozde Atalay">
+<meta property="og:description" content="Lisbon, 19 and 20 June 2027. Guest teacher at Lisbon Playground.">
+<meta property="og:image" content="https://lisbonplayground.com/epic-imbalance/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a white page standing on a tilted floor. Headings and photos lean a few
+   degrees and the red nose rolls to the low end. Emerald and fuchsia belong to Gozde,
+   yellow and the red nose are borrowed from Lisbon Playground. Single light theme by choice. */
+:root {
+  color-scheme: light;
+  --white: #FFFFFF;
+  --emerald: #0B4A38;     /* ink and dark blocks, from the wall behind her portrait */
+  --emerald-soft: #4C7567;/* secondary text */
+  --fuchsia: #D81B60;     /* Gozde's accent */
+  --yellow: #FFBF00;      /* Lisbon Playground yellow */
+  --nose: #FF1127;        /* Lisbon Playground red, used for the nose only */
+  --line: #D5E3DD;
+  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --body: "Figtree", "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(18px, 5vw, 56px);
+  --max: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--emerald);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, .strip:focus-visible { outline: 3px solid var(--fuchsia); outline-offset: 3px; }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; }
+h2 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1.05;
+  font-weight: 700;
+  font-variation-settings: "SOFT" 60, "WONK" 1;
+  letter-spacing: -0.01em;
+}
+p { margin: 0; max-width: 62ch; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+section { padding: clamp(52px, 9vw, 104px) 0; }
+.eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--emerald-soft);
+}
+.stack { display: flex; flex-direction: column; gap: 20px; }
+
+/* Top bar */
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 18px var(--gutter);
+  max-width: var(--max); margin: 0 auto;
+}
+.brand { font-weight: 700; letter-spacing: 0.05em; font-size: 0.9375rem; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 13px 24px;
+  border-radius: 999px;
+  font-weight: 700; font-size: 1rem;
+  text-decoration: none; white-space: nowrap;
+  border: 2px solid var(--emerald);
+  transition: transform .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+}
+.btn-solid { background: var(--emerald); color: var(--white); }
+.btn-ghost { background: transparent; color: var(--emerald); }
+.btn:hover { transform: rotate(-2deg) translateY(-1px); }
+.btn-solid:hover { background: var(--fuchsia); border-color: var(--fuchsia); }
+.btn-small { padding: 9px 18px; font-size: 0.9375rem; }
+
+/* Hero */
+.hero { padding-top: clamp(16px, 4vw, 40px); padding-bottom: clamp(56px, 9vw, 104px); }
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+.guest {
+  align-self: flex-start;
+  background: var(--yellow); color: var(--emerald);
+  font-weight: 700; font-size: 0.75rem; letter-spacing: 0.03em; text-transform: uppercase;
+  padding: 7px 13px; border-radius: 999px;
+  transform: rotate(-2deg);
+}
+h1 {
+  font-size: clamp(3.4rem, 15vw, 9.5rem);
+  line-height: 0.86;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  margin: 6px 0 0;
+}
+h1 .word-2 {
+  display: inline-block;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--fuchsia);
+  transform: rotate(-5deg);
+  transform-origin: left bottom;
+  margin-top: 0.12em;
+}
+.floor {
+  position: relative;
+  height: 34px;
+  width: min(100%, 520px);
+  margin: clamp(22px, 4vw, 40px) 0 6px;
+  transform: rotate(3deg);
+  transform-origin: left center;
+}
+.floor::before {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0;
+  height: 4px; border-radius: 4px; background: var(--emerald);
+}
+.nose {
+  position: absolute; bottom: 4px; left: calc(100% - 30px);
+  width: 30px; height: 30px; border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, #ff8f9a 0 12%, var(--nose) 46%);
+  animation: roll 1.9s cubic-bezier(.45,.05,.3,1) .35s backwards;
+}
+@keyframes roll {
+  from { left: 0; transform: rotate(-540deg); }
+  82%  { left: calc(100% - 30px); }
+  90%  { left: calc(100% - 44px); }
+  to   { left: calc(100% - 30px); transform: rotate(0); }
+}
+.sub { font-family: var(--display); font-size: clamp(1.25rem, 3.2vw, 1.75rem); font-weight: 500; font-style: italic; line-height: 1.3; }
+.when { font-weight: 700; font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-photo { position: relative; }
+.hero-photo img {
+  width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover;
+  border-radius: 10px;
+  transform: rotate(2.5deg);
+  box-shadow: 14px 16px 0 var(--fuchsia);
+}
+
+/* Workshop text */
+.two {
+  display: grid; gap: clamp(28px, 6vw, 72px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  align-items: center;
+}
+.lean-r img { border-radius: 10px; width: 100%; object-fit: cover; aspect-ratio: 3 / 4; transform: rotate(2deg); }
+.for {
+  font-family: var(--display); font-weight: 500;
+  font-size: clamp(1.3rem, 3.2vw, 1.8rem); line-height: 1.32; max-width: 30ch;
+}
+.pull {
+  font-family: var(--display); font-style: italic; font-weight: 600;
+  font-size: clamp(1.7rem, 5vw, 2.6rem); line-height: 1.1;
+  color: var(--fuchsia); max-width: 16ch;
+  transform: rotate(-2deg); transform-origin: left center;
+  margin: 8px 0;
+}
+
+/* What we will do */
+.do { background: var(--yellow); }
+.do .eyebrow { color: var(--emerald); }
+.pair { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; align-items: end; }
+.pair img { border-radius: 10px; width: 100%; object-fit: cover; }
+.pair img:first-child { aspect-ratio: 4 / 3; transform: rotate(-1.5deg); }
+.pair img:last-child { aspect-ratio: 1 / 1; transform: rotate(3deg) translateY(18px); }
+
+/* Gallery */
+.gallery { background: var(--emerald); color: var(--white); }
+.gallery .eyebrow { color: #A9CDBF; }
+.g-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.g-nav { display: flex; gap: 10px; }
+.g-nav button {
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 2px solid var(--white); background: transparent; color: var(--white);
+  font-size: 1.25rem; cursor: pointer; font-family: var(--body);
+}
+.g-nav button:hover { background: var(--yellow); border-color: var(--yellow); color: var(--emerald); }
+.strip {
+  display: flex; gap: 16px; margin-top: 28px;
+  overflow-x: auto; scroll-snap-type: x mandatory;
+  padding: 12px var(--gutter) 28px;
+  scrollbar-width: thin; scrollbar-color: #5E927F transparent;
+}
+.strip figure { margin: 0; flex: none; scroll-snap-align: center; min-width: 0; }
+.strip img { height: clamp(260px, 52vw, 440px); width: auto; border-radius: 8px; }
+.strip figure:nth-child(odd) img { transform: rotate(-1.2deg); }
+.strip figure:nth-child(even) img { transform: rotate(1.4deg); }
+
+/* Gozde */
+.portraits { position: relative; padding: 0 12% 14% 0; }
+.portraits img { border-radius: 10px; object-fit: cover; }
+.p-main { width: 100%; aspect-ratio: 1 / 1; transform: rotate(-2.5deg); }
+.p-clown {
+  position: absolute; right: 0; bottom: 0; width: 42%; aspect-ratio: 3 / 4.6;
+  transform: rotate(4deg); border: 6px solid var(--white);
+}
+.teaching { margin: 0; }
+.teaching img { border-radius: 10px; width: 100%; transform: rotate(1deg); }
+blockquote {
+  margin: 4px 0; padding-left: 20px; border-left: 4px solid var(--fuchsia);
+  font-family: var(--display); font-style: italic; font-weight: 500;
+  font-size: clamp(1.25rem, 3vw, 1.6rem); line-height: 1.32; max-width: 30ch;
+}
+blockquote cite { display: block; margin-top: 10px; font-family: var(--body); font-style: normal; font-size: 0.875rem; font-weight: 600; color: var(--emerald-soft); }
+.link { font-weight: 700; text-decoration-color: var(--fuchsia); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* Practical */
+.practical { padding-top: 0; }
+.details { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(24px, 5vw, 56px); }
+.details div { padding: 18px 0; border-top: 1px solid var(--line); }
+.details dt { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--emerald-soft); }
+.details dd { margin: 4px 0 0; font-family: var(--display); font-size: clamp(1.2rem, 2.8vw, 1.5rem); font-weight: 600; font-variant-numeric: tabular-nums; }
+.details dd small { display: block; font-family: var(--body); font-size: 0.9375rem; font-weight: 400; color: var(--emerald-soft); }
+
+/* Booking */
+.booking { background: var(--fuchsia); color: var(--white); }
+.booking .btn { border-color: var(--white); }
+.booking .btn-solid { background: var(--white); color: var(--fuchsia); }
+.booking .btn-solid:hover { background: var(--yellow); border-color: var(--yellow); color: var(--emerald); }
+.booking .btn-ghost { color: var(--white); }
+.contacts { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+footer { padding: 28px 0 40px; font-size: 0.9375rem; color: var(--emerald-soft); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+@media (max-width: 760px) {
+  .hero-grid, .two, .pair { grid-template-columns: minmax(0, 1fr); }
+  .hero-photo { margin: 8px 12px 20px 0; }
+  .hero-photo img { box-shadow: 9px 10px 0 var(--fuchsia); }
+  .pair img:last-child { transform: rotate(2deg); width: 70%; justify-self: end; margin-top: -40px; }
+  .details { grid-template-columns: minmax(0, 1fr); }
+  .portraits { max-width: 360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .nose { animation: none; }
+  .btn { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">LISBON PLAYGROUND</div>
+  <a class="btn btn-solid btn-small" href="#booking">Book a place</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="stack">
+      <div class="guest">Guest teacher at Lisbon Playground</div>
+      <div>
+        <h1>Epic<br><span class="word-2">Imbalance</span></h1>
+        <div class="floor" aria-hidden="true"><span class="nose"></span></div>
+      </div>
+      <p class="sub">2 day intensive clown workshop with Gozde Atalay</p>
+      <p class="when">19 and 20 June 2027 · Lisbon</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="#booking">Book a place</a>
+        <a class="btn btn-ghost" href="#workshop">Read about the workshop</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="img/hero.jpg" alt="Four clowns in red noses and bright costumes lean forward, staring at something with wide eyes">
+    </div>
+  </div>
+</section>
+
+<section id="workshop" style="padding-top:0">
+  <div class="wrap two">
+    <div class="stack">
+      <div class="eyebrow">The workshop</div>
+      <p class="for">The seminar addresses itself to performers, therapists, educators or any person who is interested in exploring new paths of expression and their creative potentials.</p>
+      <p>The Clown path starts when you let yourself immerse into the unknown aspects of your personality. When you experience imbalance and connect with the untamed Other within yourself. Looking for your own clown is a personal exploration.</p>
+      <p class="pull">A spiritual adventure inside out.</p>
+      <p>A process of discovering the Other within who deeply enjoys failing and the chaotic, unpredictable nature of life.</p>
+      <p>This invites you to contact and start a dialogue with that inner presence, to enrich your creative potential, celebrating and integrating the strange, untamed and sublime. The clown awakening starts when you let yourself immerse into the Unknown, when you give yourself the permission to experience off-balance and walk into emptiness. It is when you connect with your transparent state of being that your clown appears.</p>
+      <p>The clown follows his/her impulses and is eager to find his/her own unique solution for any problem that emerges through his/her poetic journey. He/she is a playful being existing in the HERE and NOW, full of surprises for us and for himself/herself. The clown does everything with pleasure and a sense of joy!</p>
+    </div>
+    <div class="lean-r">
+      <img src="img/door.jpg" alt="A workshop group in red noses crowds into a round wooden doorway, all looking at the camera">
+    </div>
+  </div>
+</section>
+
+<section class="do" id="what-we-do">
+  <div class="wrap two">
+    <div class="stack">
+      <div class="eyebrow">In these two days</div>
+      <h2>Chaos, failure and the completely unknown</h2>
+      <p>In this workshop we will develop the ability to accept chaos, failure and the completely unknown as vital elements within our creative process.</p>
+      <p>We will awaken our bodies, our playfulness, our awareness, our simplicity and we will free ourselves from fear and judgment through games, movement exercises, improvisation, method of three sec. and collective singing.</p>
+      <p>We will bring out our hidden, unlived qualities and create a playful dialogue with them. The red nose, which is the smallest mask in the world, will guide the individual clowns to emerge.</p>
+    </div>
+    <div class="pair">
+      <img src="img/dance.jpg" alt="A group dances in a sunlit studio with arms in the air">
+      <img src="img/splash.jpg" alt="A bearded clown pours a glass of water over his partner while holding yellow flowers">
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="photos" aria-label="Photos from Gozde's workshops">
+  <div class="wrap g-head">
+    <div class="stack">
+      <div class="eyebrow">Photos</div>
+      <h2>From Gozde's workshops</h2>
+    </div>
+    <div class="g-nav">
+      <button type="button" id="g-prev" aria-label="Previous photo">←</button>
+      <button type="button" id="g-next" aria-label="Next photo">→</button>
+    </div>
+  </div>
+  <div class="strip" id="strip" tabindex="0">
+    <figure><img src="img/duo.jpg" alt="Two clowns give a thumbs up in front of a red velvet curtain"></figure>
+    <figure><img src="img/laugh.jpg" alt="Four participants in black laugh together, red noses hanging around their necks"></figure>
+    <figure><img src="img/hug.jpg" alt="A group hug in the middle of a studio floor"></figure>
+    <figure><img src="img/garden.jpg" alt="Six clowns in mismatched costumes pose in a garden"></figure>
+    <figure><img src="img/faces.jpg" alt="Eight clowns in red noses react to something off camera"></figure>
+    <figure><img src="img/grass.jpg" alt="Clowns in costume lie in a circle on the grass, holding their red noses in their hands"></figure>
+    <figure><img src="img/stage.jpg" alt="A clown ensemble on stage holds back one determined clown in a silver corset"></figure>
+    <figure><img src="img/pyramid.jpg" alt="Participants build a human pyramid in a studio"></figure>
+    <figure><img src="img/run.jpg" alt="Two participants in red noses run across a dark studio, laughing"></figure>
+  </div>
+</section>
+
+<section id="gozde">
+  <div class="wrap two">
+    <div class="portraits">
+      <img class="p-main" src="img/gozde-portrait.jpg" alt="Gozde Atalay pulls a wide-eyed funny face in front of a green wall">
+      <img class="p-clown" src="img/gozde-clown.jpg" alt="Gozde in a red nose with a pink lotus flower on her head, against a yellow backdrop">
+    </div>
+    <div class="stack">
+      <div class="eyebrow">The teacher</div>
+      <h2>Gozde Atalay</h2>
+      <blockquote>
+        "My work as an artist is at times mad in a creative feeling. It is often funny and playful. Tender and sensual. Intense and precise. It is foolish but also mystic and spiritual."
+      </blockquote>
+      <p>Gozde Atalay is a physical theater facilitator, director and actress born in Turkey and based in Athens. She has been performing since 2000 and graduated from the department of Istanbul University Theatre Criticism and Dramaturgy in 2004.</p>
+      <p>As a clown, she first trained in 2009 at EMCA (Municipality Circus School) in Spain, also engaging actively with other circus techniques. From 2011 to 2012 she taught in the social circus school for children "Cabuwazi" in Berlin.</p>
+      <p>As a physical theater performer, she studied with Hernan Gene and Gabriel Chame Buendia at "Chame and Gene Estudios Teatrales" in Madrid and with Thomas Prattki at the London International School of Performing Arts, where she completed the new full-time professional development program in 2014 and 2015 with a scholarship. She also trained with Mario Gonzalez, Giovanni Fusetti, Tony De Maeyer, Elke Klusmann and Patrick Van Den Boom.</p>
+      <p>At the moment she is touring with her new show "Nomad" in Europe, with recent stops at the Edinburgh Fringe Summerhall in 2023, CO.MOON.A Festival in Alytus in 2024, and Red Pearl Festival in Helsinki in 2025. Since 2006, she has been living and working in several countries, where she is performing, directing and teaching in various international projects.</p>
+      <p><a class="link" href="https://www.gozde-atalay.com/" rel="noopener">gozde-atalay.com</a></p>
+      <figure class="teaching">
+        <img src="img/gozde-teaching.jpg" alt="Gozde sits among workshop participants, holding a frame drum and watching the floor">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="practical" id="practical">
+  <div class="wrap stack">
+    <div class="eyebrow">Practical</div>
+    <dl class="details">
+      <div><dt>Schedule</dt><dd>Saturday 19 and Sunday 20 June 2027 <small>10:00 to 18:00, 14 hours in total</small></dd></div>
+      <div><dt>Fee</dt><dd>€200</dd></div>
+      <div><dt>Group</dt><dd>Max 14 participants</dd></div>
+      <div><dt>Language</dt><dd>English</dd></div>
+      <div><dt>Experience</dt><dd>None needed</dd></div>
+      <div><dt>Venue</dt><dd>Lisbon <small>Address to be announced</small></dd></div>
+      <div><dt>Red noses</dt><dd>Provided</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="wrap stack">
+    <h2>Booking</h2>
+    <p>Booking is essential because of limited spaces. Write to us on WhatsApp or by email.</p>
+    <div class="cta">
+      <a class="btn btn-solid" href="https://wa.me/351937990470" rel="noopener">WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:playgroundlisbon@gmail.com?subject=Epic%20Imbalance">Email</a>
+    </div>
+    <p class="contacts">+351 937 990 470 · playgroundlisbon@gmail.com</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Lisbon Playground · Lisbon, Portugal</span>
+    <span>Instagram <a class="link" href="https://www.instagram.com/lisbon_playground/" rel="noopener">@lisbon_playground</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var strip = document.getElementById('strip');
+  function step(dir) {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    strip.scrollBy({ left: dir * strip.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  document.getElementById('g-prev').addEventListener('click', function () { step(-1); });
+  document.getElementById('g-next').addEventListener('click', function () { step(1); });
+  strip.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+})();
+</script>
+</body>
+</html>
