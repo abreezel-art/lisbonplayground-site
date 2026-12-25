@@ -113,8 +113,10 @@ section { padding: clamp(52px, 9vw, 104px) 0; }
   padding: 7px 13px; border-radius: 999px;
   transform: rotate(-2deg);
 }
+.hero-text { container-type: inline-size; min-width: 0; }
 h1 {
-  font-size: clamp(3.4rem, 15vw, 9.5rem);
+  font-size: clamp(3.4rem, 9vw, 6.4rem);
+  font-size: clamp(3.2rem, 20cqi, 9.5rem);
   line-height: 0.86;
   font-weight: 900;
   letter-spacing: -0.03em;
@@ -276,7 +278,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 <main>
 <section class="hero">
   <div class="wrap hero-grid">
-    <div class="stack">
+    <div class="stack hero-text">
       <div class="guest">Guest teacher at Lisbon Playground</div>
       <div>
         <h1>Epic<br><span class="word-2">Imbalance</span></h1>
